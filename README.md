@@ -94,14 +94,14 @@ flowchart TD
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Primary Stack | Docs | Last Push (UTC) | Description |
 | :--- | :---: | :---: | :---: | :--- |
-| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-01` | Open-source 52 mm enclosed all-metal sequential sim racing shifter (STEP-verified McMaster-Carr hardware + WebGL 3D simulator) |
-| **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-01` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
+| **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-03` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
+| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-03` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
+| **[llmlite-modelmanager](https://github.com/spelech/llmlite-modelmanager)** | `Python` | — | `2026-12-02` | Lightweight Python orchestration layer for local LLM deployments, model lifecycle switching, and health monitoring. |
+| **[CLIAgentDispatch](https://github.com/spelech/CLIAgentDispatch)** | `Python` | — | `2026-12-02` | Universal headless and CLI AI agent delegation gateway bridging local execution engines with FastMCP. |
+| **[filament-drybox-rewinder](https://github.com/spelech/filament-drybox-rewinder)** | `Python` | [Docs](https://spelech.github.io/filament-drybox-rewinder/) | `2026-12-02` | Shelf-mounted 4L cereal container auto-rewinding filament drybox with 1-1/2 in PVC core, 4-stage PETG spiral springs, captive M3 keeper trunnions, and poka-yoke keying for Prusa MMU3. |
 | **[contextcortex](https://github.com/spelech/contextcortex)** | `Python` | [Docs](https://spelech.github.io/contextcortex/) | `2026-12-01` | High-performance Model Context Protocol (MCP) server providing deep codebase indexing, AST analysis, and memory context. |
 | **[curatarr](https://github.com/spelech/curatarr)** | `TypeScript` | [Docs](https://spelech.github.io/curatarr/) | `2026-11-30` | Intelligent media library auditing, duplicate detection, and decluttering platform for Plex, Tautulli, Sonarr, and Radarr. |
 | **[LocalLLMServerManager](https://github.com/spelech/LocalLLMServerManager)** | `C#` | [Docs](https://spelech.github.io/LocalLLMServerManager/) | `2026-11-29` | C# / .NET management service and API for orchestrating local LLM backends, model routing, and GPU resource allocation. |
-| **[GoogleAssistantEntityConsole](https://github.com/spelech/GoogleAssistantEntityConsole)** | `Python` | — | `2026-11-27` | Web interface and API console for inspecting, configuring, and testing Home Assistant Google Assistant entity exposures. |
-| **[model-context-gateway](https://github.com/spelech/model-context-gateway)** | `C#` | [Docs](https://spelech.github.io/model-context-gateway/) | `2026-11-27` | C# ASP.NET Core Gateway Router, OAuth 2.0 Provider, and Semantic Tool Catalog for Model Context Protocol (MCP) servers. |
-| **[agent-preview-hub](https://github.com/spelech/agent-preview-hub)** | `Python` | — | `2026-11-26` | Self-hosted interactive preview hub, Mermaid studio, and Markdown/Diff renderer for AI coding agents. |
 <!-- RECENT_ACTIVITY:END -->
 
 ---
