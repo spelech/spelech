@@ -94,14 +94,14 @@ flowchart TD
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Primary Stack | Docs | Last Push (UTC) | Description |
 | :--- | :---: | :---: | :---: | :--- |
+| **[wyze-photogrammetry-scanner](https://github.com/spelech/wyze-photogrammetry-scanner)** | `Python` | [Docs](https://spelech.github.io/wyze-photogrammetry-scanner/) | `2026-12-07` | Open-source multi-camera Wyze Cam v2 & Cam Pan 3D photogrammetry scanner with parametric build123d CAD, Thingino firmware provisioning, ChArUco calibration, and CUDA COLMAP/Nerfstudio reconstruction. |
+| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-07` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
+| **[curatarr](https://github.com/spelech/curatarr)** | `TypeScript` | [Docs](https://spelech.github.io/curatarr/) | `2026-12-07` | Intelligent media library auditing, duplicate detection, and decluttering platform for Plex, Tautulli, Sonarr, and Radarr. |
 | **[LocalLLMServerManager](https://github.com/spelech/LocalLLMServerManager)** | `C#` | [Docs](https://spelech.github.io/LocalLLMServerManager/) | `2026-12-06` | C# / .NET management service and API for orchestrating local LLM backends, model routing, and GPU resource allocation. |
-| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-06` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
 | **[model-context-gateway](https://github.com/spelech/model-context-gateway)** | `C#` | [Docs](https://spelech.github.io/model-context-gateway/) | `2026-12-05` | C# ASP.NET Core Gateway Router, OAuth 2.0 Provider, and Semantic Tool Catalog for Model Context Protocol (MCP) servers. |
 | **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-05` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
 | **[ha-shade-complete](https://github.com/spelech/ha-shade-complete)** | `Python` | — | `2026-12-05` | Comprehensive Home Assistant integration for motorized shades: sun tracking, virtual tilt entities, and adaptive battery calibration. |
 | **[GoogleAssistantEntityConsole](https://github.com/spelech/GoogleAssistantEntityConsole)** | `Python` | — | `2026-12-04` | Web interface and API console for inspecting, configuring, and testing Home Assistant Google Assistant entity exposures. |
-| **[contextcortex](https://github.com/spelech/contextcortex)** | `Python` | [Docs](https://spelech.github.io/contextcortex/) | `2026-12-04` | High-performance Model Context Protocol (MCP) server providing deep codebase indexing, AST analysis, and memory context. |
-| **[llmlite-modelmanager](https://github.com/spelech/llmlite-modelmanager)** | `Python` | — | `2026-12-02` | Lightweight Python orchestration layer for local LLM deployments, model lifecycle switching, and health monitoring. |
 <!-- RECENT_ACTIVITY:END -->
 
 ---
