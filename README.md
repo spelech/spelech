@@ -94,8 +94,8 @@ flowchart TD
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Primary Stack | Docs | Last Push (UTC) | Description |
 | :--- | :---: | :---: | :---: | :--- |
+| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-09` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
 | **[model-context-gateway](https://github.com/spelech/model-context-gateway)** | `C#` | [Docs](https://spelech.github.io/model-context-gateway/) | `2026-12-08` | C# ASP.NET Core Gateway Router, OAuth 2.0 Provider, and Semantic Tool Catalog for Model Context Protocol (MCP) servers. |
-| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-08` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
 | **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-08` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
 | **[wyze-photogrammetry-scanner](https://github.com/spelech/wyze-photogrammetry-scanner)** | `Python` | [Docs](https://spelech.github.io/wyze-photogrammetry-scanner/) | `2026-12-08` | Open-source multi-camera Wyze Cam v2 & Cam Pan 3D photogrammetry scanner with parametric build123d CAD, Thingino firmware provisioning, ChArUco calibration, and CUDA COLMAP/Nerfstudio reconstruction. |
 | **[vision-pipeline](https://github.com/spelech/vision-pipeline)** | `HTML` | — | `2026-12-08` | Computer vision processing pipeline for real-time camera stream analysis, object detection, and alert routing. |
