@@ -94,7 +94,7 @@ flowchart TD
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Primary Stack | Docs | Last Push (UTC) | Description |
 | :--- | :---: | :---: | :---: | :--- |
-| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-14` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
+| **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-16` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
 | **[curatarr](https://github.com/spelech/curatarr)** | `TypeScript` | [Docs](https://spelech.github.io/curatarr/) | `2026-12-14` | Intelligent media library auditing, duplicate detection, and decluttering platform for Plex, Tautulli, Sonarr, and Radarr. |
 | **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-14` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
 | **[llmlite-modelmanager](https://github.com/spelech/llmlite-modelmanager)** | `Python` | — | `2026-12-13` | Lightweight Python orchestration layer for local LLM deployments, model lifecycle switching, and health monitoring. |
