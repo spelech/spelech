@@ -94,14 +94,14 @@ flowchart TD
 <!-- RECENT_ACTIVITY:START -->
 | Repository | Primary Stack | Docs | Last Push (UTC) | Description |
 | :--- | :---: | :---: | :---: | :--- |
+| **[LocalLLMServerManager](https://github.com/spelech/LocalLLMServerManager)** | `C#` | [Docs](https://spelech.github.io/LocalLLMServerManager/) | `2026-12-27` | C# / .NET management service and API for orchestrating local LLM backends, model routing, and GPU resource allocation. |
+| **[skadis-vertical](https://github.com/spelech/skadis-vertical)** | `Python` | — | `2026-12-26` | Parametric, 100% support-free horizontal-slot IKEA SKADIS dovetail mounting system (hooks, bins, keyboard hooks, wall mounts, gaming/audio holders) |
 | **[shifter-design](https://github.com/spelech/shifter-design)** | `HTML` | [Docs](https://spelech.github.io/shifter-design/) | `2026-12-26` | Open-source 52 mm enclosed all-metal sequential sim racing shifter built from standard industrial hardware and 3D-printed housings |
 | **[RigSwitch](https://github.com/spelech/RigSwitch)** | `C#` | [Docs](https://spelech.github.io/RigSwitch/) | `2026-12-26` | Native Windows system tray control plane and workstation orchestrator for instant profile switching between desk and sim-rig. |
 | **[model-context-gateway](https://github.com/spelech/model-context-gateway)** | `C#` | [Docs](https://spelech.github.io/model-context-gateway/) | `2026-12-25` | C# ASP.NET Core Gateway Router, OAuth 2.0 Provider, and Semantic Tool Catalog for Model Context Protocol (MCP) servers. |
 | **[ha-presence-detection-designer](https://github.com/spelech/ha-presence-detection-designer)** | `Python` | — | `2026-12-23` | Home Assistant custom integration combining Wasp-in-a-Box presence, entity condition matrices, and VLM/LLM snapshot verification. |
 | **[ha-shade-complete](https://github.com/spelech/ha-shade-complete)** | `Python` | — | `2026-12-22` | Comprehensive Home Assistant integration for motorized shades: sun tracking, virtual tilt entities, and adaptive battery calibration. |
 | **[curatarr](https://github.com/spelech/curatarr)** | `TypeScript` | [Docs](https://spelech.github.io/curatarr/) | `2026-12-21` | Intelligent media library auditing, duplicate detection, and decluttering platform for Plex, Tautulli, Sonarr, and Radarr. |
-| **[LocalLLMServerManager](https://github.com/spelech/LocalLLMServerManager)** | `C#` | [Docs](https://spelech.github.io/LocalLLMServerManager/) | `2026-12-20` | C# / .NET management service and API for orchestrating local LLM backends, model routing, and GPU resource allocation. |
-| **[llmlite-modelmanager](https://github.com/spelech/llmlite-modelmanager)** | `Python` | — | `2026-12-17` | Lightweight Python orchestration layer for local LLM deployments, model lifecycle switching, and health monitoring. |
 <!-- RECENT_ACTIVITY:END -->
 
 ---
